@@ -132,6 +132,7 @@ export default function App() {
       setBestStreakThisGame(0);
       setActiveView('home');
       setGameState('PLAYING');
+      window.mindcase?.start?.();
       playStartSound(soundEnabled);
       window.scrollTo({ top: 0, behavior: 'smooth' });
     },
@@ -199,6 +200,7 @@ export default function App() {
       })
     );
     playFinishSound(soundEnabled, finalScore >= Math.ceil(totalRounds * 0.7));
+    window.mindcase?.finish?.();
     setGameState('GAME_OVER');
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [batch, roundIndex, results, bestStreakThisGame, soundEnabled]);
