@@ -13,7 +13,9 @@ interface CachedPool {
 }
 
 const TOTAL_ROUNDS = 10;
-const CACHE_BASE_DIR = path.resolve(process.cwd(), '.cache');
+const CACHE_BASE_DIR = process.env.VERCEL
+  ? path.resolve('/tmp', 'wobu-cache')
+  : path.resolve(process.cwd(), '.cache');
 const memoryCache = new Map<string, CachedPool>();
 
 function getUtcDateKey(): string {
