@@ -1,0 +1,6 @@
+{
+  "name": "Which One Blew Up?",
+  "description": "A daily 10-round guessing game where two posts face off with likes hidden. Pick the one that blew up and challenge friends with your score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
